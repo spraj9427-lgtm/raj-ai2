@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Language &amp; Voice">
+        <ListPreference
+            app:key="pref_language"
+            app:title="Assistant Language"
+            app:defaultValue="hi"
+            app:entries="@array/language_entries"
+            app:entryValues="@array/language_values"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:key="pref_voice_gender"
+            app:title="Voice Gender (महिला / पुरुष आवाज)"
+            app:defaultValue="female"
+            app:entries="@array/voice_gender_entries"
+            app:entryValues="@array/voice_gender_values"
+            app:useSimpleSummaryProvider="true" />
+
+        <SeekBarPreference
+            app:key="pref_voice_pitch"
+            app:title="Voice Pitch (%)"
+            app:defaultValue="105"
+            app:min="70"
+            android:max="140"
+            app:showSeekBarValue="true" />
+
+        <SeekBarPreference
+            app:key="pref_voice_rate"
+            app:title="Speaking Speed (%)"
+            app:defaultValue="100"
+            app:min="70"
+            android:max="140"
+            app:showSeekBarValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Online &amp; Offline Mode">
+        <SwitchPreferenceCompat
+            app:key="pref_offline_only"
+            app:title="Offline-Only Mode"
+            app:summary="Use on-device memory and rules without internet calls"
+            app:defaultValue="false" />
+
+        <EditTextPreference
+            app:key="pref_api_url"
+            app:title="Online LLM Endpoint URL"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:key="pref_api_key"
+            app:title="API Key"
+            app:summary="Stored locally in app preferences" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Privacy &amp; Memory">
+        <SwitchPreferenceCompat
+            app:key="pref_face_consent"
+            app:title="Camera &amp; Face Recognition Consent"
+            app:summary="Process face detection strictly on-device"
+            app:defaultValue="false" />
+
+        <Preference
+            app:key="pref_clear_face"
+            app:title="Delete Saved Face Data" />
+
+        <Preference
+            app:key="pref_clear_memory"
+            app:title="Clear Conversation Memory" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

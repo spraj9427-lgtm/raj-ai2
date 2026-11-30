@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAJ AI</string>
+    <string name="settings_title">RAJ AI Settings</string>
+    <string name="face_recognition_title">Face Recognition</string>
+    <string name="ask_raj_hint">Ask RAJ in Hindi, English, or Rajasthani…</string>
+    <string name="send">Send</string>
+    <string name="speak">Speak</string>
+    <string name="face_initializing">Checking consent &amp; camera…</string>
+    <string name="save_face">Save My Face</string>
+    <string name="delete_face">Delete Face Data</string>
+    <string name="camera_permission_denied">Camera permission denied.</string>
+
+    <string-array name="language_entries">
+        <item>Hindi (हिन्दी)</item>
+        <item>Rajasthani (राजस्थानी)</item>
+        <item>English (India)</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>hi</item>
+        <item>raj</item>
+        <item>en</item>
+    </string-array>
+
+    <string-array name="voice_gender_entries">
+        <item>Female (महिला आवाज)</item>
+        <item>Male (पुरुष आवाज)</item>
+    </string-array>
+
+    <string-array name="voice_gender_values">
+        <item>female</item>
+        <item>male</item>
+    </string-array>
+</resources>

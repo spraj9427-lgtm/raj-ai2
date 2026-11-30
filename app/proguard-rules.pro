@@ -1,0 +1,3 @@
+-keep class com.rajai.assistant.data.local.** { *; }
+-keep class com.rajai.assistant.scheduler.ReminderWorker { *; }
+-dontwarn com.google.mlkit.**
